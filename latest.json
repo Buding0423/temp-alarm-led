@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "file": "https://aka.doubaocdn.com/s/pPWjYbWDja",
-  "size": 1184208,
-  "md5": "03819de601ebd08ecb36abc73096aea4",
-  "note": "WiFi 密码外置到 flash，网页填一次；新增云端自更新 /api/checkupdate"
+  "version": "1.7.1",
+  "file": "https://aka.doubaocdn.com/s/MP3zgbJx8O",
+  "size": 1183888,
+  "md5": "ace78747bf5c1510869e19274470d058",
+  "note": "WiFi 密码外置到 flash；新增 /api/checkupdate 板子自己拉固件"
 }
