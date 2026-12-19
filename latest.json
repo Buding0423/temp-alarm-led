@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
-  "file": "https://aka.doubaocdn.com/s/MP3zgbJx8O",
-  "size": 1183888,
-  "md5": "ace78747bf5c1510869e19274470d058",
-  "note": "WiFi 密码外置到 flash；新增 /api/checkupdate 板子自己拉固件"
+  "version": "1.7.3",
+  "file": "https://aka.doubaocdn.com/s/pvdDrg0b0y",
+  "size": 1186064,
+  "md5": "d3ac9cd63251b1f6e69f7f5cdfd4d611",
+  "note": "自动更新（开机 30 秒 + 每 6 小时）、网页更新按钮、固件版本号显示"
 }
